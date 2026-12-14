@@ -1,28 +1,39 @@
 ### 👋 Hello, I'm Hirotaka Koga (kght6123/げぐはつ書房) 👋
 
-Front-end Engineer | React.js/Next.js | Tailwind CSS Enthusiast
+Web Engineer | React.js/Next.js | Tailwind CSS Enthusiast | AI-assisted Development
 
 #### 👶 About Me
 
-I am a father of two who enjoys web front-end development. Recently, I've been mainly using TypeScript, React, Next.js, Tailwind CSS, etc.
+I am a father of two who enjoys web front-end development. I mainly use TypeScript, React, Next.js and Tailwind CSS, and at work I also take care of web security and architecture.
 
-I'll be working an average of 1-3 hours a day, but I'm looking for a repository where I can improve my skills or contribute as a side job. (as of 2024)
+These days I build small developer tools around AI coding agents such as Claude Code: Agent Skills, terminal tools and code review workflows. I am also learning Python and Rust by reading and reviewing AI-written code.
 
 ![Profile](images/profile.png)
 
 #### 🛠️ Skills
 
-This is a level where you can read code and develop common components and applications.
-
-- React.js/Next.js
-- Vue.js/Nuxt.js: Vue.js 2.x, Nuxt.js 2.x only. 
-- jQuery/Bootstrap/jQuery UI
+- TypeScript / React.js / Next.js (App Router)
+- Tailwind CSS (v3 / v4), StyleX
+- Vue.js/Nuxt.js: Vue.js 2.x, Nuxt.js 2.x
+- Web security (CSP, CSRF and more) / AWS
+- AI-assisted development: Claude Code, Agent Skills
+- Learning: Python, Rust
 
 I am very knowledgeable about Tailwind CSS.
 
+#### 🧰 Recent Projects
+
+| Repository | Description |
+|:-----------|:------------|
+| [skill-marketplace-template](https://github.com/kght6123/skill-marketplace-template) | Agent Skills marketplace for Claude Code / Copilot CLI / Codex CLI / OpenCode |
+| [ai-kanban-terminal](https://github.com/kght6123/ai-kanban-terminal) | Browser-based terminal (xterm.js + node-pty), runs with one `npx` command |
+| [tailwind-qr-playground](https://github.com/kght6123/tailwind-qr-playground) | Stateless Tailwind CSS playground with multipart QR scanning and QR sheet export |
+| [claude-security-weekly-scan](https://github.com/kght6123/claude-security-weekly-scan) | GitHub Action: weekly diff scan with the Claude Security plugin, then Issue / fix PR / Slack notice |
+| [techbook-template](https://github.com/kght6123/techbook-template) / [techbook-template-cli](https://github.com/kght6123/techbook-template-cli) | Template and CLI for writing technical doujinshi at げぐはつ書房 |
+
 #### 📘 Doujinshi (Self-Published Book)
 
-I'm currently writing a doujinshi about Tailwind CSS!
+I write doujinshi about Tailwind CSS and web development at げぐはつ書房.
 
 | ![Tailwind CSS まとめ Advanced！新世界へ](images/tailwindcss-matome.jpg) | ![Tailwind CSSの推し理由を語る本！](images/tailwindcss-oshiriyuu.jpg) | ![Next.jsとTailwind CSSで始めるWebアプリケーション開発](images/nextjs-tailwindcss.jpg) |
 |:-------------------:|:-------------------:|:-------------------:|
@@ -30,9 +41,11 @@ I'm currently writing a doujinshi about Tailwind CSS!
 
 You can find more details and purchase it [here](https://kght6123.booth.pm).
 
+Now writing: a book on how to review AI-written code in a language you don't know yet (Python first).
+
 ### 📫 Contact
 
-- Twitter: https://twitter.com/kght6123
+- X (Twitter): https://x.com/kght6123
 - GitHub: https://github.com/kght6123
 
 Feel free to reach out for inquiries or collaboration opportunities!
