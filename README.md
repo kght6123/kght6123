@@ -52,6 +52,8 @@ You can find more details and purchase it [here](https://kght6123.booth.pm).
 
 - X (Twitter): https://x.com/kght6123
 - GitHub: https://github.com/kght6123
+- Blog (Japanese): https://kght6123.page
+- Portfolio (Japanese): https://portfolio.kght6123.page
 
 Feel free to reach out for inquiries or collaboration opportunities!
 
