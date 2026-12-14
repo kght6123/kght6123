@@ -1,6 +1,6 @@
 ### 👋 Hello, I'm Hirotaka Koga (kght6123/げぐはつ書房) 👋
 
-Web Engineer | React.js/Next.js | Tailwind CSS Enthusiast | AI-assisted Development
+Frontend / Web Engineer | React.js/Next.js | Tailwind CSS Enthusiast | AI-assisted Development
 
 #### 👶 About Me
 
@@ -31,6 +31,13 @@ I am very knowledgeable about Tailwind CSS.
 | [claude-security-weekly-scan](https://github.com/kght6123/claude-security-weekly-scan) | GitHub Action: weekly diff scan with the Claude Security plugin, then Issue / fix PR / Slack notice |
 | [techbook-template](https://github.com/kght6123/techbook-template) / [techbook-template-cli](https://github.com/kght6123/techbook-template-cli) | Template and CLI for writing technical doujinshi at げぐはつ書房 |
 
+#### 📕 Commercial Book
+
+「Tailwind CSS まとめ」 (技術の泉シリーズ, インプレスR&D) is the commercial edition of my Tailwind CSS doujinshi, printed in color.
+
+- [Amazon](https://www.amazon.co.jp/dp/4295600237/)
+- [Sample code and errata](https://github.com/kght6123/irdtechbook-tailwind-css-matome-samplecode)
+
 #### 📘 Doujinshi (Self-Published Book)
 
 I write doujinshi about Tailwind CSS and web development at げぐはつ書房.
@@ -41,8 +48,6 @@ I write doujinshi about Tailwind CSS and web development at げぐはつ書房.
 
 You can find more details and purchase it [here](https://kght6123.booth.pm).
 
-Now writing: a book on how to review AI-written code in a language you don't know yet (Python first).
-
 ### 📫 Contact
 
 - X (Twitter): https://x.com/kght6123
@@ -52,4 +57,4 @@ Feel free to reach out for inquiries or collaboration opportunities!
 
 ---
 
-Detailed work history and information regarding output can be found on [My Portfolio Site (Japanese)](https://kght6123-work.pages.dev).
+Detailed work history and information regarding output can be found on [My Portfolio Site (Japanese)](https://portfolio.kght6123.page).
