@@ -31,7 +31,7 @@ I am very knowledgeable about Tailwind CSS.
 
 #### 📕 Commercial Book
 
-「Tailwind CSS まとめ」 (技術の泉シリーズ, インプレスR&D) is the commercial edition of my Tailwind CSS doujinshi, printed in color.
+「Tailwind CSS まとめ」 (技術の泉シリーズ, インプレスR&D) is the commercial edition of my Tailwind CSS doujinshi, printed in color. It is based on Tailwind CSS v3.
 
 - [Amazon](https://www.amazon.co.jp/dp/4295600237/)
 - [Sample code and errata](https://github.com/kght6123/irdtechbook-tailwind-css-matome-samplecode)
@@ -40,13 +40,13 @@ I am very knowledgeable about Tailwind CSS.
 
 I write doujinshi about Tailwind CSS and web development at げぐはつ書房, and have taken part in 技術書典 up to 技術書典21.
 
-| ![Tailwind CSS v4 まとめ Advanced！新世界へ](images/tailwindcss-matome.jpg) | ![Tailwind CSSの推し理由を語る本！](images/tailwindcss-oshiriyuu.jpg) | ![Next.jsとTailwind CSSで始めるWebアプリケーション開発](images/nextjs-tailwindcss.jpg) |
+| ![Tailwind CSS まとめ](images/tailwindcss-matome.jpg) | ![Tailwind CSSの推し理由を語る本！](images/tailwindcss-oshiriyuu.jpg) | ![Next.jsとTailwind CSSで始めるWebアプリケーション開発](images/nextjs-tailwindcss.jpg) |
 |:-------------------:|:-------------------:|:-------------------:|
-| [Booth](https://booth.pm/ja/items/3039023) / [Amazon](https://kdp.amazon.co.jp/amazon-dp-action/jp/dualbookshelf.marketplacelink/B0BFHZG1QK) | [Booth](https://booth.pm/ja/items/4151967) / [Amazon](https://kdp.amazon.co.jp/amazon-dp-action/jp/dualbookshelf.marketplacelink/B0BF34MLL9) | [Booth](https://booth.pm/ja/items/4485386) |
+| [Booth (v4 edition)](https://booth.pm/ja/items/3039023) / [Amazon Kindle (v3 edition)](https://kdp.amazon.co.jp/amazon-dp-action/jp/dualbookshelf.marketplacelink/B0BFHZG1QK) | [Booth](https://booth.pm/ja/items/4151967) / [Amazon](https://kdp.amazon.co.jp/amazon-dp-action/jp/dualbookshelf.marketplacelink/B0BF34MLL9) | [Booth](https://booth.pm/ja/items/4485386) |
 
 More recent books:
 
-- 「Tailwind CSS v4 まとめ Advanced！新世界へ」 (技術書典21, fully revised for Tailwind CSS v4): [Booth](https://booth.pm/ja/items/3039023)
+- 「Tailwind CSS v4 まとめ Advanced！新世界へ」 (技術書典21, fully revised for Tailwind CSS v4, BOOTH only; the Kindle edition is still the v3 edition): [Booth](https://booth.pm/ja/items/3039023)
 - 「なぜ、そのコードをAIに任せてはいけないのか？」 (技術書典18, free PDF): [Booth](https://booth.pm/ja/items/6988322)
 - 「未来を創るアクセシビリティ React Aria究極ガイド 〜全ての開発者が押さえるべきヘッドレスUIの最前線〜」 (技術書典17): [Booth](https://booth.pm/ja/items/6238256)
 - 「VivlioStyleとRehype/RemarkではじめるCSS組版による同人誌制作」 (技術書典16): [Booth](https://booth.pm/ja/items/5757411)
