@@ -25,7 +25,7 @@ I am very knowledgeable about Tailwind CSS.
 
 | Repository | Description |
 |:-----------|:------------|
-| [skill-marketplace-template](https://github.com/kght6123/skill-marketplace-template) | Agent Skills marketplace for Claude Code / Copilot CLI / Codex CLI / OpenCode |
+| [kght6123-skills](https://github.com/kght6123/kght6123-skills) | Agent Skills marketplace for Claude Code / Copilot CLI / Codex CLI / OpenCode |
 | [tailwind-qr-playground](https://github.com/kght6123/tailwind-qr-playground) | Stateless Tailwind CSS playground with multipart QR scanning and QR sheet export |
 | [techbook-template](https://github.com/kght6123/techbook-template) / [techbook-template-cli](https://github.com/kght6123/techbook-template-cli) | Template and CLI for writing technical doujinshi at げぐはつ書房 |
 
